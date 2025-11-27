@@ -1,0 +1,11 @@
+
+(base) C:\Users\STARKI>
+(base) C:\Users\STARKI>cd Downloads
+
+(base) C:\Users\STARKI\Downloads>cd jarkom
+
+(base) C:\Users\STARKI\Downloads\jarkom>python client.py
+Host: localhost
+Port: 0001
+hii
+hii jg

@@ -1,0 +1,16 @@
+
+(base) C:\Users\STARKI>pp
+'pp' is not recognized as an internal or external command,
+operable program or batch file.
+
+(base) C:\Users\STARKI>cd Downloads
+
+(base) C:\Users\STARKI\Downloads>cd jarkom
+
+(base) C:\Users\STARKI\Downloads\jarkom>python server.py
+Host: localhost
+Port: 0001
+New connection at ID 0 ('127.0.0.1', 62702)
+New connection at ID 1 ('127.0.0.1', 64180)
+ID 0: hii
+ID 1: hii jg
